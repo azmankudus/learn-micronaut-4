@@ -1,9 +1,30 @@
 <a id="top"></a>
-# 🚀 learn-micronaut-4
 
-> *Your launchpad for building blazing-fast microservices with **Micronaut Framework 4** — because life's too short for slow apps.* <span style="float: right;">[🔝](#top)</span>
+<h1 align="center">🚀 LEARN : MICRONAUT 4</h1>
 
-![Micronaut 4](https://micronaut.io/images/Micronaut_OG_Logo.png)
+<p align="center">
+  <strong>Cloud-Native • Serverless-Ready • Ultra-Low Latency • GraalVM Optimized</strong>
+</p>
+
+<p align="center">
+  <i>The Ultimate Playground for Blazing-Fast Microservices with <b>Micronaut Framework 4</b> — because life's too short for slow apps.</i>
+</p>
+
+<p align="center">
+  <a href="https://micronaut.io/">
+    <img src="https://img.shields.io/badge/Micronaut-4.10.9-blue?style=for-the-badge&logo=micronaut&logoColor=white" alt="Micronaut Version" />
+  </a>
+  <a href="https://jdk.java.net/21/">
+    <img src="https://img.shields.io/badge/JDK-21-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="JDK Version" />
+  </a>
+  <a href="https://gradle.org/">
+    <img src="https://img.shields.io/badge/Build-Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Build System" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License" />
+  </a>
+  <span style="float: right;">[🔝](#top)</span>
+</p>
 
 ---
 
